@@ -1,0 +1,3 @@
+SRF05.c:18:6:SRF05_Init	8	static
+SRF05.c:54:7:SRF05_GetDistance	16	static
+SRF05.c:73:6:TIM3_IRQHandler	4	static

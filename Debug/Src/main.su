@@ -1,0 +1,9 @@
+main.c:39:6:LCD_UpdateServos	40	static
+main.c:59:6:LCD_ShowServoAction	88	static
+main.c:87:6:Servo_MoveSmooth	40	static
+main.c:106:6:AutoGrab	16	static
+main.c:145:6:HandlePadKey	72	static
+main.c:172:6:GoHome	8	static
+main.c:182:6:ScanSequence	32	static
+main.c:202:6:HandleSliderChar	80	static
+main.c:250:5:main	16	static

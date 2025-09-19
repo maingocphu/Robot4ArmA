@@ -1,0 +1,8 @@
+LCD.c:15:6:lcd_update_address	16	static
+LCD.c:19:6:lcd_send_cmd	24	static
+LCD.c:35:6:lcd_send_data	24	static
+LCD.c:51:6:lcd_clear	8	static
+LCD.c:56:6:lcd_put_cur	16	static
+LCD.c:69:6:lcd_force_reset	8	static
+LCD.c:81:6:lcd_init	8	static
+LCD.c:96:6:lcd_print	16	static

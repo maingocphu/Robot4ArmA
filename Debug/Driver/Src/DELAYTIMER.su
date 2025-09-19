@@ -1,0 +1,4 @@
+DELAYTIMER.c:10:6:TIM4_Init	4	static
+DELAYTIMER.c:26:6:delay_us	16	static
+DELAYTIMER.c:31:6:delay_ms	16	static
+DELAYTIMER.c:38:6:delay_s	16	static

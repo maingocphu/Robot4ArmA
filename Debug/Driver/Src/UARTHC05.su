@@ -1,0 +1,6 @@
+UARTHC05.c:15:6:UART1_Init	16	static
+UARTHC05.c:37:6:USART1_IRQHandler	4	static
+UARTHC05.c:44:9:UART1_Available	4	static
+UARTHC05.c:49:6:UART1_ReadChar	16	static
+UARTHC05.c:55:6:UART1_SendChar	16	static
+UARTHC05.c:61:6:UART1_SendString	16	static
